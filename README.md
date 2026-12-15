@@ -48,6 +48,29 @@ Learning Objectives
 - Understand network traffic through packet analysis.
 - Improve practical cybersecurity knowledge.
 
+- Repository Navigation
+
+Explore the practical exercises and documentation:
+
+- "Nmap Practical Exercises" (./Nmap/)
+- "Wireshark Packet Analysis" (./Wireshark/)
+- "Linux Command-Line Practice" (./Linux-Commands/)
+- "Practical Screenshots" (./Screenshots/)
+
+Practical Documentation
+
+Nmap
+
+- "TCP SYN Scan" (./Nmap/TCP-SYN-Scan.md)
+- "UDP Scan" (./Nmap/UDP-Scan.md)
+- "Service Version Detection" (./Nmap/Service-Version-Detection.md)
+- "Operating System Detection" (./Nmap/OS-Detection.md)
+
+Wireshark
+
+- "ICMP Packet Analysis" (./Wireshark/ICMP-Packet-Analysis.md)
+- "FTP Packet Analysis" (./Wireshark/FTP-Packet-Analysis.md)
+
 Author
 
 Abdul Kashif Ali VM
